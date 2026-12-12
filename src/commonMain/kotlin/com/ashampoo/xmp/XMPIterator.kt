@@ -358,7 +358,7 @@ public class XMPIterator(
 
         /**
          * Calls hasNext() and returnes the prepared node. Afterward its set to null.
-         * The existance of returnProperty indicates if there is a next node, otherwise
+         * The existence of returnProperty indicates if there is a next node, otherwise
          * an exceptio is thrown.
          *
          * @see Iterator.next
